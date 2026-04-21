@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Terms and Conditions</title>
+  <meta charset="UTF-8">
+</head>
+<body>
+  <h1>Terms and Conditions</h1>
+
+  <p>Effective Date: 1/1/2026</p>
+
+  <h2>Service Description</h2>
+  <p>This Service provides a personal AI assistant that communicates via SMS to assist with reminders, notes, and informational requests.</p>
+
+  <h2>Message Frequency</h2>
+  <p>Message frequency varies based on user interaction.</p>
+
+  <h2>Message and Data Rates</h2>
+  <p>Message and data rates may apply depending on your mobile carrier plan.</p>
+
+  <h2>User Consent</h2>
+  <p>By initiating a conversation with the Service, you consent to receive SMS messages in response to your requests.</p>
+
+  <h2>Opt-Out Instructions</h2>
+  <p>You can opt out at any time by replying STOP. For help, reply HELP.</p>
+
+  <h2>Limitations</h2>
+  <p>The Service is provided as-is and may not be error-free or uninterrupted.</p>
+
+  <h2>Liability</h2>
+  <p>We are not liable for any damages resulting from the use of this Service.</p>
+
+  <h2>Contact</h2>
+  <p>For support, contact: derderian@gmail.com]</p>
+</body>
+</html>
